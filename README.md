@@ -183,6 +183,7 @@ Impostazioni predefinite consigliate:
 | La presenza resta dopo aver chiuso il gioco | Attendi il timeout (25 s) o chiudi/riapri il programma PC. |
 | Windows SmartScreen blocca l'EXE | L'eseguibile non è firmato: **Ulteriori informazioni → Esegui comunque**. |
 | Il plugin non si carica | Controlla <code>sdmc:/luma/plugins/default.3gx</code>, abilita Plugin Loader e riavvia la console. |
+| Luma mostra **Outdated plugin file** / `0xD8E07402` | Rimuovi i vecchi plugin anche dalle cartelle col Title ID (es. <code>luma/plugins/00040000001B8700/</code>) e reinstalla l'ultima versione del CIA. |
 | Un altro plugin "default" è scomparso | L'installer salva quello precedente in <code>default.3gx.bak</code> e lo ripristina con **Y**. |
 
 ### Firewall di Windows
