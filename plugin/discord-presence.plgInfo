@@ -1,0 +1,12 @@
+Author: 3DS Discord Presence
+Version:
+  Major: 1
+  Minor: 0
+  Revision: 0
+Title: 3DS Discord Presence
+Summary: Invia il gioco in corso al PC via UDP
+Description: Plugin Luma3DS che comunica con l'app 3DS Discord Presence su Windows.
+Compatibility: Any
+MemorySize: 2MiB
+UsePrivateMemory: true
+EventsSelfManaged: false

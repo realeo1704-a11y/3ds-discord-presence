@@ -1,0 +1,33 @@
+# Build outputs
+plugin/Build/
+plugin/*.elf
+plugin/*.3gx
+plugin/*.lst
+plugin/*.map
+plugin/.make_*
+installer/build/
+installer/build.log
+installer/*.elf
+installer/*.3dsx
+installer/*.cia
+installer/data/default.3gx
+installer/assets/icon.bin
+installer/assets/banner.bin
+helper/bin/
+helper/obj/
+helper.tests/bin/
+helper.tests/obj/
+dist/
+
+# Local references and experiments
+_refs/
+tmp/
+data/ref/
+data/titles.json
+data/titles_curl.json
+tmp_*
+
+# IDE / user files
+.vs/
+*.user
+*.suo

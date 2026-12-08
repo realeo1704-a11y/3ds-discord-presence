@@ -1,0 +1,43 @@
+name: Build helper
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 9.0.x
+
+      - name: Restore
+        run: dotnet restore helper.tests/HelperTests.csproj
+
+      - name: Build
+        run: dotnet build helper.tests/HelperTests.csproj -c Release --no-restore
+
+      - name: Test
+        run: dotnet run --project helper.tests/HelperTests.csproj -c Release --no-build
+
+      - name: Publish helper
+        run: >
+          dotnet publish helper/3DSDiscordPresence.csproj -c Release -r win-x64
+          --self-contained true -p:PublishSingleFile=true
+          -p:IncludeNativeLibrariesForSelfExtract=true
+          -p:EnableCompressionInSingleFile=true
+          -p:DebugType=None -o dist
+
+      - name: Upload executable
+        uses: actions/upload-artifact@v4
+        with:
+          name: 3DSDiscordPresence-win-x64
+          path: dist/3DSDiscordPresence.exe
+          if-no-files-found: error
