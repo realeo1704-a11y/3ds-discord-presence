@@ -73,7 +73,7 @@ Nella stessa release trovi anche **<code>default.3gx</code>** per l'installazion
 Il programma CIA:
 
 - installa <code>sdmc:/luma/plugins/default.3gx</code>;
-- crea <code>sdmc:/3ds/discord-presence/config.txt</code>;
+- usa <code>sdmc:/3ds/discord-presence/config.txt</code> (viene creato quando premi **X**);
 - permette di scegliere l'IP del PC con **X**;
 - con **Y** rimuove il plugin e ripristina un eventuale plugin precedente salvato come <code>default.3gx.bak</code>.
 
